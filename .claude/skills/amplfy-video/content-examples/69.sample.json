@@ -1,0 +1,8 @@
+{"ticker":["Harga minyak mentah dunia naik 3% minggu ini","Ringgit dibuka lemah berbanding dolar AS","Subsidi bersasar diteruskan","Pengguna digesa rancang perjalanan"],
+ "scenes":[
+ {"tag":"BREAKING NEWS","place":"KUALA LUMPUR","lines":["Harga petrol",{"text":"naik lagi","highlight":"naik"}],"seconds":4.5},
+ {"tag":"PUNCA 1","place":"PASARAN DUNIA","lines":["Minyak mentah dunia",{"text":"80 USD setong","highlight":"80 USD"}],"seconds":5},
+ {"tag":"PUNCA 2","lines":["Ringgit lemah,","import jadi","lebih mahal"],"seconds":5},
+ {"tag":"PUNCA 3","place":"DASAR","lines":[{"text":"Subsidi kini disasarkan","highlight":"disasarkan"},"Yang layak sahaja dapat",{"text":"harga lama","color":"grey"}],"seconds":6},
+ {"tag":"KESIMPULAN","lines":["Harga ikut pasaran,",{"text":"bukan ikut suka","color":"red"}],"seconds":4.5}
+]}

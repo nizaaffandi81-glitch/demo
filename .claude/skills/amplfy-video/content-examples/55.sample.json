@@ -1,0 +1,15 @@
+{
+  "accent": "#ffb86b",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"],
+  "tag": "cerita bisnes · hari ini",
+  "chapters": [
+    {"at_word": 12, "small": "satu masa dulu", "title": "Company yang power"},
+    {"at_word": 32, "small": "kemudian", "title": "Dua tiga tahun lepas"},
+    {"at_word": 61, "small": "puncanya", "title": "Sebab utama"}
+  ],
+  "polaroids": [
+    {"from_word": 4, "to_word": 11, "big": "Tutup", "caption": "banyak company"},
+    {"from_word": 53, "to_word": 60, "big": "Gah", "caption": "dari luar"},
+    {"from_word": 62, "to_word": 66, "big": "Kos", "caption": "punca sebenar"}
+  ]
+}

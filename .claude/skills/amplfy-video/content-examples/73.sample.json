@@ -1,0 +1,8 @@
+{"channel": "Update Tenaga", "edition": "Minggu 47",
+ "scenes": [
+  {"tag": "Harga minyak", "icon": "chart", "lines": ["Harga petrol", {"text": "naik lagi", "highlight": "naik", "highlight_color": "red"}], "number": "RM3.47", "number_label": "seliter RON97", "seconds": 5},
+  {"tag": "Pasaran dunia", "icon": "globe", "lines": ["Minyak mentah dunia", {"text": "melonjak 12%", "highlight": "12%"}, "dalam sebulan"], "seconds": 5},
+  {"tag": "Teknologi", "icon": "robot", "lines": ["AI kini ramal", "harga minyak", {"text": "lebih tepat", "color": "cyan"}], "number": "2x", "number_label": "lebih tepat", "seconds": 5},
+  {"tag": "Subsidi", "icon": "shield", "lines": ["Subsidi bersasar", "dikaji semula"], "seconds": 4},
+  {"tag": "Tip", "icon": "bolt", "lines": ["Jimat minyak:", "servis enjin,", {"text": "pandu berhemah", "highlight": "berhemah"}], "seconds": 5}
+ ]}

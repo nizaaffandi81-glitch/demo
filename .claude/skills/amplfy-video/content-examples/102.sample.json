@@ -1,0 +1,25 @@
+{
+  "accent": "#4f46e5",
+  "keywords": ["sekarang", "company", "wow", "power", "hebat", "2-3", "kenapa", "luaranya", "gah", "sebab"],
+  "keyword_colors": {"tutup": "#ef4444", "goyang": "#f59e0b", "kos": "#ef4444"},
+  "topic": "Kenapa syarikat tutup?",
+  "cards": [
+    {"type": "bars", "from_word": 5, "to_word": 14, "title": "Syarikat aktif", "sub": "indeks, 2020 = 100",
+     "bars": [{"label": "2020", "value": 92}, {"label": "2021", "value": 78}, {"label": "2022", "value": 61},
+              {"label": "2023", "value": 40}, {"label": "2024", "value": 22}],
+     "alert_from": 3, "tag": "▼ 76%", "at_word": 8},
+    {"type": "gauge", "from_word": 9, "to_word": 14, "title": "Kestabilan", "level": 45, "label": "GOYANG", "at_word": 10},
+    {"type": "line", "from_word": 18, "to_word": 31, "title": "Nilai syarikat", "sub": "dari luar nampak",
+     "from": 0, "to": 248, "prefix": "+", "suffix": "%", "pop": "wow!", "pop_at_word": 27, "badge": "⭐ Hebat", "badge_at_word": 30},
+    {"type": "question", "from_word": 46, "to_word": 52, "question": "Kenapa jadi macam tu?", "chips": ["📈 Jualan", "👥 Pelanggan", "💰 Kos"]},
+    {"type": "ring", "from_word": 53, "to_word": 60, "title": "Luaran", "sub": "imej & jenama", "percent": 94, "tone": "good", "note": "⭐⭐⭐⭐⭐ Gah"},
+    {"type": "ring", "from_word": 57, "to_word": 60, "title": "Dalaman", "sub": "baki tunai", "percent": 18, "tone": "bad", "note": "⚠ Bocor"},
+    {"type": "donut", "from_word": 61, "to_word": 66, "title": "Punca utama", "sub": "ke mana duit pergi",
+     "slices": [{"label": "Kos operasi", "percent": 64}, {"label": "Gaji", "percent": 20}, {"label": "Lain-lain", "percent": 16}], "at_word": 66}
+  ],
+  "panels": [
+    {"type": "trend", "from_word": 32, "to_word": 45, "title": "Hasil jualan, tahun demi tahun",
+     "points": [15, 40, 68, 85, 90, 72, 40, 8], "labels": ["Mula", "Tahun 1", "Tahun 2", "Tahun 3"],
+     "stamp": "DITUTUP", "stamp_at_word": 45}
+  ]
+}

@@ -1,0 +1,340 @@
+{
+ "language": "ms",
+ "words": [
+  {
+   "w": "Sekarang",
+   "start": 0.0,
+   "end": 0.98
+  },
+  {
+   "w": "ni",
+   "start": 0.98,
+   "end": 1.32
+  },
+  {
+   "w": "kalau",
+   "start": 1.32,
+   "end": 1.46
+  },
+  {
+   "w": "kita",
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "w": "tengok",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "w": "banyak",
+   "start": 1.94,
+   "end": 2.26
+  },
+  {
+   "w": "company",
+   "start": 2.26,
+   "end": 2.7
+  },
+  {
+   "w": "tengah",
+   "start": 2.7,
+   "end": 3.26
+  },
+  {
+   "w": "tutup,",
+   "start": 3.26,
+   "end": 3.7
+  },
+  {
+   "w": "tengah",
+   "start": 3.78,
+   "end": 4.0
+  },
+  {
+   "w": "goyang",
+   "start": 4.0,
+   "end": 4.34
+  },
+  {
+   "w": "kan",
+   "start": 4.34,
+   "end": 4.54
+  },
+  {
+   "w": "Ada",
+   "start": 4.54,
+   "end": 4.92
+  },
+  {
+   "w": "pula",
+   "start": 4.92,
+   "end": 5.22
+  },
+  {
+   "w": "company",
+   "start": 5.22,
+   "end": 5.52
+  },
+  {
+   "w": "yang",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "w": "kita",
+   "start": 5.76,
+   "end": 5.92
+  },
+  {
+   "w": "jenis",
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "w": "tengok",
+   "start": 6.16,
+   "end": 6.46
+  },
+  {
+   "w": "Dia,",
+   "start": 6.46,
+   "end": 6.74
+  },
+  {
+   "w": "at",
+   "start": 6.88,
+   "end": 7.0
+  },
+  {
+   "w": "one",
+   "start": 7.0,
+   "end": 7.2
+  },
+  {
+   "w": "point",
+   "start": 7.2,
+   "end": 7.32
+  },
+  {
+   "w": "kita",
+   "start": 7.32,
+   "end": 7.48
+  },
+  {
+   "w": "nampak",
+   "start": 7.48,
+   "end": 7.8
+  },
+  {
+   "w": "dia",
+   "start": 7.8,
+   "end": 7.9
+  },
+  {
+   "w": "macam",
+   "start": 7.9,
+   "end": 8.22
+  },
+  {
+   "w": "wow",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "w": "company",
+   "start": 8.44,
+   "end": 8.76
+  },
+  {
+   "w": "ni",
+   "start": 8.76,
+   "end": 8.96
+  },
+  {
+   "w": "power",
+   "start": 8.96,
+   "end": 9.42
+  },
+  {
+   "w": "hebat",
+   "start": 9.42,
+   "end": 10.04
+  },
+  {
+   "w": "Tapi",
+   "start": 10.04,
+   "end": 10.52
+  },
+  {
+   "w": "dia",
+   "start": 10.52,
+   "end": 10.66
+  },
+  {
+   "w": "tiba",
+   "start": 10.66,
+   "end": 10.94
+  },
+  {
+   "w": "2",
+   "start": 10.94,
+   "end": 11.1
+  },
+  {
+   "w": "-3",
+   "start": 11.1,
+   "end": 11.3
+  },
+  {
+   "w": "tahun",
+   "start": 11.3,
+   "end": 11.58
+  },
+  {
+   "w": "lepas",
+   "start": 11.58,
+   "end": 11.72
+  },
+  {
+   "w": "tu",
+   "start": 11.72,
+   "end": 11.82
+  },
+  {
+   "w": "kita",
+   "start": 11.82,
+   "end": 11.96
+  },
+  {
+   "w": "tengok",
+   "start": 11.96,
+   "end": 12.18
+  },
+  {
+   "w": "oh",
+   "start": 12.18,
+   "end": 12.32
+  },
+  {
+   "w": "dia",
+   "start": 12.32,
+   "end": 12.42
+  },
+  {
+   "w": "dah",
+   "start": 12.42,
+   "end": 12.54
+  },
+  {
+   "w": "tutup",
+   "start": 12.54,
+   "end": 13.4
+  },
+  {
+   "w": "Kenapa",
+   "start": 13.4,
+   "end": 13.8
+  },
+  {
+   "w": "jadi",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "w": "macam",
+   "start": 13.98,
+   "end": 14.12
+  },
+  {
+   "w": "tu",
+   "start": 14.12,
+   "end": 14.28
+  },
+  {
+   "w": "sedangkan",
+   "start": 14.28,
+   "end": 14.54
+  },
+  {
+   "w": "kita",
+   "start": 14.54,
+   "end": 14.74
+  },
+  {
+   "w": "tengok",
+   "start": 14.74,
+   "end": 15.56
+  },
+  {
+   "w": "company",
+   "start": 15.56,
+   "end": 15.92
+  },
+  {
+   "w": "ni",
+   "start": 15.92,
+   "end": 16.22
+  },
+  {
+   "w": "secara",
+   "start": 16.22,
+   "end": 16.6
+  },
+  {
+   "w": "luaranya",
+   "start": 16.6,
+   "end": 17.02
+  },
+  {
+   "w": "gah",
+   "start": 17.02,
+   "end": 17.4
+  },
+  {
+   "w": "hebat",
+   "start": 17.4,
+   "end": 17.8
+  },
+  {
+   "w": "apa",
+   "start": 17.8,
+   "end": 17.92
+  },
+  {
+   "w": "semua",
+   "start": 17.92,
+   "end": 18.5
+  },
+  {
+   "w": "Antara",
+   "start": 18.5,
+   "end": 18.98
+  },
+  {
+   "w": "sebab",
+   "start": 18.98,
+   "end": 19.3
+  },
+  {
+   "w": "ni",
+   "start": 19.3,
+   "end": 19.48
+  },
+  {
+   "w": "adalah",
+   "start": 19.48,
+   "end": 19.68
+  },
+  {
+   "w": "sebab",
+   "start": 19.68,
+   "end": 20.0
+  },
+  {
+   "w": "kos...",
+   "start": 20.0,
+   "end": 20.18
+  }
+ ]
+}

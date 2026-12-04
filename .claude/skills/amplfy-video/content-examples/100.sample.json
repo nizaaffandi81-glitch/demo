@@ -1,0 +1,26 @@
+{
+  "accent": "#ffd23f",
+  "keywords": ["sekarang", "goyang", "power", "hebat", "gah", "luaranya", "kos", "tahun", "2-3", "wow", "sebab"],
+  "keyword_colors": {"tutup": "#ff3b30", "kenapa": "#22d3ee"},
+  "callouts": [{"text": "KENAPA?", "at_word": 46, "color": "#22d3ee"}],
+  "panels": [
+    {"type": "cards", "from_word": 4, "to_word": 11, "title": "PANTAU SYARIKAT", "color": "#ff4d6d", "status": "AKTIF",
+     "cards": [
+       {"label": "CO_01", "becomes": "GOYANG", "at_word": 10, "tone": "warn"},
+       {"label": "CO_02", "becomes": "TUTUP", "at_word": 8, "tone": "bad"},
+       {"label": "CO_03"},
+       {"label": "CO_04", "becomes": "TUTUP", "at_word": 8, "tone": "bad"},
+       {"label": "CO_05", "becomes": "GOYANG", "at_word": 10, "tone": "warn"},
+       {"label": "CO_06", "becomes": "TUTUP", "at_word": 8, "tone": "bad"}]},
+    {"type": "counter", "from_word": 23, "to_word": 31, "title": "NILAI SYARIKAT", "color": "#35e08a",
+     "from": 0, "to": 321, "prefix": "+", "suffix": "%", "chart": "up"},
+    {"type": "timeline", "from_word": 32, "to_word": 45, "title": "LINI MASA", "color": "#22d3ee",
+     "headline": "2–3 TAHUN LEPAS", "steps": ["TAHUN 1", "TAHUN 2", "TAHUN 3"],
+     "ending": "TUTUP ✕", "ending_at_word": 45, "ending_color": "#ff3b30"},
+    {"type": "versus", "from_word": 53, "to_word": 60, "title": "DI LUAR vs DI DALAM", "color": "#a78bfa",
+     "left_label": "LUARAN", "left_value": "GAH", "right_label": "DALAMAN", "right_value": "???",
+     "right_at_word": 59, "right_color": "#ffd23f", "check": true},
+    {"type": "stamp", "from_word": 61, "to_word": 66, "title": "PUNCA UTAMA", "color": "#ff3b30",
+     "word": "KOS", "sub": "💸", "at_word": 62}
+  ]
+}

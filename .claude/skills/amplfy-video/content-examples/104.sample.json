@@ -1,0 +1,19 @@
+{
+  "accent": "#e8c987",
+  "keywords": ["tutup", "goyang", "kenapa", "gah", "kos", "hebat", "power", "wow", "2-3", "luaranya", "sebab", "tahun", "banyak", "sekarang", "company"],
+  "scenes": [
+    {"type": "title", "from_word": 0, "to_word": 11, "small": "realiti hari ini", "text": "Ramai yang tumbang", "highlight": "tumbang"},
+    {"type": "icons", "from_word": 5, "to_word": 11, "label": "banyak syarikat", "left_icon": "shop", "right_icon": "tower",
+     "lines": [{"text": "tutup", "at_word": 8}, {"text": "goyang", "at_word": 10, "gold": true}]},
+    {"type": "pillars", "from_word": 12, "to_word": 22, "left_label": "tumbuh", "right_label": "naik"},
+    {"type": "split", "from_word": 23, "to_word": 45, "drawing": "tower", "label": "pada satu ketika", "light_at_word": 27,
+     "lines": [{"text": "Power.", "at_word": 30}, {"text": "Hebat.", "at_word": 31, "gold": true}],
+     "then_at_word": 32, "then_label": "2–3 tahun kemudian", "steps": ["tahun 1", "tahun 2", "tahun 3"], "steps_at_word": 35,
+     "ending": "Tutup.", "ending_at_word": 45},
+    {"type": "title", "from_word": 46, "to_word": 52, "small": "persoalannya", "text": "Kenapa?", "big": true},
+    {"type": "versus", "from_word": 53, "to_word": 60, "left_label": "luaran", "left_value": "gah", "left_at_word": 57,
+     "right_label": "dalaman", "right_value": "?", "right_at_word": 59},
+    {"type": "title", "from_word": 61, "to_word": 66, "small": "antara puncanya", "text": "Yang tak nampak", "highlight": "nampak"},
+    {"type": "big_word", "from_word": 61, "to_word": 66, "icon": "bucket", "label": "punca utama", "word": "Kos", "at_word": 66}
+  ]
+}

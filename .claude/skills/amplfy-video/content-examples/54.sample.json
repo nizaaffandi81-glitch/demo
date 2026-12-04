@@ -1,0 +1,18 @@
+{
+  "accent": "#4f8cff",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"],
+  "scenes": [
+    {"from_word": 4, "to_word": 11, "headline": "Banyak company tutup", "sub": "ada yang goyang",
+     "broll": {"type": "icons", "link": "arrow", "items": [
+       {"icon": "building", "label": "Company", "at_word": 6},
+       {"icon": "chart", "label": "Tutup", "at_word": 8},
+       {"icon": "coin", "label": "Goyang", "at_word": 10}]}},
+    {"from_word": 32, "to_word": 45, "headline": "2-3 tahun kemudian",
+     "number": {"from": 0, "to": 3, "suffix": " tahun", "label": "terus tutup", "at_word": 35}},
+    {"from_word": 53, "to_word": 60, "headline": "Luaran nampak gah",
+     "broll": {"type": "timeline", "points": [
+       {"label": "Gah", "year": "Luar", "at_word": 57},
+       {"label": "Hebat", "at_word": 58},
+       {"label": "Dalaman?", "year": "Dalam", "at_word": 60}]}}
+  ]
+}

@@ -1,0 +1,10 @@
+{"paper_name": "Warta Kita", "date": "Isnin, 18 November",
+ "scenes": [
+  {"kicker": "Terkini", "lines": ["Harga petrol", {"text": "naik lagi!", "highlight": "naik"}],
+   "subtitle": "Pengguna mula berkira-kira setiap kali singgah di stesen minyak", "stamp": "Terkini", "seconds": 5.5},
+  {"kicker": "Dunia", "lines": ["Minyak mentah", "dunia melonjak", {"text": "ke paras tertinggi", "color": "red"}],
+   "subtitle": "Bekalan dikurangkan, permintaan terus meningkat", "seconds": 5.5},
+  {"lines": ["Ringgit lemah,", {"text": "kos import bertambah", "highlight": "bertambah"}], "seconds": 5},
+  {"kicker": "Ekonomi", "lines": ["Subsidi", "makin berat", "ditanggung", "kerajaan"], "seconds": 5},
+  {"lines": [{"text": "Jimat minyak,", "highlight": "Jimat"}, "rancang perjalanan"], "subtitle": "Kongsi kereta, servis enjin, elak pecut mengejut", "stamp": "Ingat!", "seconds": 5}
+ ]}

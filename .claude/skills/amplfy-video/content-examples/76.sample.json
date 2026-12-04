@@ -1,0 +1,31 @@
+{
+  "speakers": {
+    "A": {
+      "name": "Aiman",
+      "role": "Host"
+    },
+    "B": {
+      "name": "Dr. Sarah",
+      "role": "Pakar bisnes"
+    }
+  },
+  "turns": [
+    {
+      "from_word": 0,
+      "speaker": "A"
+    },
+    {
+      "from_word": 19,
+      "speaker": "B"
+    },
+    {
+      "from_word": 32,
+      "speaker": "A"
+    },
+    {
+      "from_word": 46,
+      "speaker": "B"
+    }
+  ],
+  "show": "Borak Bisnes"
+}

@@ -1,0 +1,7 @@
+{"scenes":[
+{"style":"01","seconds":3,"label":"SEJARAH","icon":"question","lines":[{"text":"Kenapa Belanda datang menjajah?","highlight":"menjajah?"}]},
+{"style":"10","seconds":6.7,"lines":[{"text":"REMPAH","color":"gold"}],"broll":{"type":"icons","link":"plus","items":[{"icon":"clove","label":"CENGKIH"},{"icon":"nutmeg","label":"PALA"},{"icon":"coin","label":"EMAS"}]}},
+{"style":"14","seconds":7.6,"lines":["VOC ditubuhkan"],"broll":{"type":"timeline","points":[{"year":"1602","label":"VOC ditubuhkan"},{"label":"Tentera sendiri"}]}},
+{"style":"01","seconds":6.9,"lines":["Pelabuhan dirampas"],"broll":{"type":"route","ship":true,"points":[{"label":"Belanda"},{"label":"Batavia"},{"label":"Melaka","year":"1641"}]}},
+{"style":"10","seconds":5.6,"lines":["DAGANG JADI JAJAHAN"],"broll":{"type":"icons","link":"arrow","items":[{"icon":"ship","label":"DAGANG"},{"icon":"flag","label":"JAJAH"},{"icon":"coin","label":"UNTUNG"}]}}
+]}

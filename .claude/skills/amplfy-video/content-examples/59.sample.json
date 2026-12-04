@@ -1,0 +1,12 @@
+{
+  "accent": "#ff3d71",
+  "keywords": ["tutup", "goyang", "power", "hebat", "kos"],
+  "cards": [
+    {"type": "post", "from_word": 5, "to_word": 11, "author": "Usahawan Muda",
+     "text": "Kenapa banyak company sekarang tengah tutup, tengah goyang? Siapa perasan?", "likes": "8.9K", "highlight": "tengah tutup"},
+    {"type": "news", "from_word": 32, "to_word": 45, "source": "BERITA BISNES",
+     "headline": "Syarikat yang nampak hebat tutup selepas 2-3 tahun", "text": "Penganalisis kata masalah dalaman jarang nampak dari luar.", "highlight": "tutup"},
+    {"type": "post", "from_word": 61, "to_word": 66, "author": "Akauntan Jujur",
+     "text": "Antara sebab utama company tutup: kos yang tak terkawal.", "likes": "15K", "highlight": "kos"}
+  ]
+}

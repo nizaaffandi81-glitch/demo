@@ -1,0 +1,10 @@
+{
+  "accent": "#ff2d55",
+  "badge": "Recap live",
+  "keywords": ["tutup", "goyang", "hebat", "kos"],
+  "deals": [
+    {"at_word": 6, "item": "Kelas bisnes tahan lama", "price": "RM99", "was": "RM199"},
+    {"at_word": 46, "item": "Audit kos 1-on-1", "price": "RM49"}
+  ],
+  "countdown": {"at_word": 53, "label": "Promo tamat", "starts_at": "00:10:00"}
+}

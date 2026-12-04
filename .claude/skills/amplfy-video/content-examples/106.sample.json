@@ -1,0 +1,37 @@
+{
+  "accent": "#e1192d",
+  "channel_tag": "BERITA TERKINI",
+  "live_label": "LANGSUNG",
+  "ticker_label": "TERKINI",
+  "ticker": ["KILANG TEKSTIL HENTI OPERASI, RATUSAN PEKERJA TERJEJAS", "RANGKAIAN KEDAI RUNCIT TUTUP 40 CAWANGAN SERENTAK",
+             "SYARIKAT PERMULAAN GAGAL DAPAT DANA BAHARU", "KOS OPERASI NAIK, PERNIAGAAN KECIL TERTEKAN",
+             "INDEKS PASARAN DITUTUP LEBIH RENDAH HARI INI", "PENGUSAHA DIGESA SEMAK ALIRAN TUNAI", "SEWA PREMIS MELONJAK DI BANDAR UTAMA"],
+  "keywords": ["tutup", "goyang", "kenapa", "kos", "2-3", "wow", "power", "hebat", "gah", "luaranya", "sebab", "company"],
+  "flash_at_words": [61],
+  "headlines": [
+    {"from_word": 0, "title": "GELOMBANG SYARIKAT TUTUP", "sub": "Banyak syarikat tutup, ada yang sedang goyang", "flash_at_word": 8},
+    {"from_word": 12, "title": "DULU NAMPAK HEBAT", "sub": "Ada syarikat yang kita sangka sangat kukuh"},
+    {"from_word": 46, "title": "KENAPA JADI BEGINI?", "sub": "Dari luar nampak gah, tapi tetap tutup"},
+    {"from_word": 53, "title": "LUARAN GAH, DALAMAN?", "sub": "Apa yang tidak kelihatan dari luar"},
+    {"from_word": 61, "title": "PUNCA SEBENAR", "sub": "Antara sebab utama syarikat tumbang"}
+  ],
+  "cards": [
+    {"type": "map", "from_word": 5, "to_word": 11, "title": "PETA · SYARIKAT TUTUP", "note": "* grafik ilustrasi",
+     "stats": [{"label": "TUTUP", "to": 1284, "at_word": 6}, {"label": "GOYANG", "to": 3560, "at_word": 9}]},
+    {"type": "profile", "from_word": 12, "to_word": 23, "title": "PROFIL SYARIKAT", "icon": "🏢", "name": "SYARIKAT A",
+     "stars": 5, "meter_label": "POPULARITI", "meter_percent": 96, "badge": "▲ TRENDING", "at_word": 14},
+    {"type": "question", "from_word": 46, "to_word": 52, "title": "PERSOALAN", "mark": "?", "text": "APA PUNCANYA?"},
+    {"type": "versus", "from_word": 53, "to_word": 60, "title": "LUARAN vs DALAMAN",
+     "left_label": "LUARAN", "left_verdict": "GAH ✓", "left_at_word": 57,
+     "right_label": "DALAMAN", "right_verdict": "RAPUH ⚠", "right_at_word": 59},
+    {"type": "bars", "from_word": 61, "to_word": 66, "title": "PUNCA UTAMA",
+     "bars": [{"label": "SEWA", "value": 170}, {"label": "GAJI", "value": 230}, {"label": "BAHAN", "value": 190}, {"label": "HUTANG", "value": 250}],
+     "word": "KOS", "sub": "▲ NAIK", "at_word": 65}
+  ],
+  "splits": [
+    {"from_word": 24, "to_word": 45, "title": "PASARAN SAHAM", "direction": "rise_fall",
+     "start": 3.2, "peak": 12.9, "end": 0, "prefix": "RM ", "decimals": 2, "turn_at_word": 34,
+     "rows": [{"name": "SYK-A", "up": "+42.1%", "down": "−38.2%"}, {"name": "SYK-B", "up": "+18.6%", "down": "−51.0%"}, {"name": "SYK-C", "up": "+27.3%", "down": "−66.4%"}],
+     "badge": "2–3 TAHUN KEMUDIAN", "badge_at_word": 35, "stamp": "DITUTUP", "stamp_at_word": 45, "window_label": "LAPORAN LANGSUNG"}
+  ]
+}

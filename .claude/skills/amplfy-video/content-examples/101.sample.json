@@ -1,0 +1,25 @@
+{
+  "keywords": ["power", "hebat", "gah", "luaranya", "tahun", "2-3", "wow", "sebab", "company", "sekarang", "tengok"],
+  "keyword_colors": {"tutup": "#ff9a85", "kenapa": "#ff9a85", "kos": "#ff9a85", "goyang": "#ff9a85"},
+  "inserts": [
+    {"type": "hop", "from_word": 0, "to_word": 4, "emoji": "🔍"},
+    {"type": "clipping", "from_word": 5, "to_word": 11, "kicker": "BERITA EKONOMI · HARI INI",
+     "headline": "BANYAK SYARIKAT", "word": "TUTUP", "at_word": 8},
+    {"type": "shaky", "from_word": 10, "to_word": 18, "picture": "office", "label": "goyang!"},
+    {"type": "polaroid", "from_word": 14, "to_word": 22, "picture": "shop", "caption": "yang ini pula…",
+     "emoji": "👀", "emoji_at_word": 18},
+    {"type": "calendar", "from_word": 32, "to_word": 45, "pages": ["TAHUN 1", "TAHUN 2", "TAHUN 3"],
+     "stamp": "TUTUP", "stamp_at_word": 45, "note": "tapi…"},
+    {"type": "note", "from_word": 46, "to_word": 52, "word": "KENAPA?", "stickers": ["❓", "🤔", "❔"]}
+  ],
+  "panels": [
+    {"type": "hype", "from_word": 23, "to_word": 31, "intro": "company ni…", "picture": "building",
+     "burst": "WOW!", "burst_at_word": 27, "tag": "POWER", "tag_at_word": 30, "word": "HEBAT", "word_at_word": 31},
+    {"type": "versus", "from_word": 53, "to_word": 60, "title": "luar vs dalam",
+     "left_label": "LUARAN", "left_picture": "facade", "left_word": "GAH!", "left_word_at_word": 57,
+     "right_label": "DALAMAN", "right_picture": "cracked", "right_value": "???", "right_at_word": 59},
+    {"type": "receipt", "from_word": 61, "to_word": 66, "intro": "antara sebab…", "title": "RESIT",
+     "items": ["sewa", "gaji", "stok", "bil"], "item_mark": "−", "total": "−−−",
+     "receipt_at_word": 62, "word": "KOS", "word_at_word": 64, "sticker": "💸"}
+  ]
+}

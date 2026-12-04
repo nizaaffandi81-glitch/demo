@@ -1,0 +1,10 @@
+{
+  "accent": "#ffcc00",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"],
+  "punch_words": [8, 30, 45, 57, 66],
+  "titles": [
+    {"from_word": 0, "to_word": 11, "small": "realiti hari ini", "text": "Banyak company tutup"},
+    {"from_word": 32, "to_word": 45, "small": "2-3 tahun kemudian", "text": "Dah tutup"},
+    {"from_word": 61, "to_word": 66, "small": "punca utama", "text": "Kos"}
+  ]
+}
