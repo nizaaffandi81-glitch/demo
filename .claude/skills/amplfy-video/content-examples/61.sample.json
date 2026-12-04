@@ -1,0 +1,10 @@
+{
+  "accent": "#3cff6e",
+  "keywords": ["tutup", "goyang", "wow", "power", "kos"],
+  "moments": [
+    {"at_word": 8, "type": "zoom", "text": "tutup lagi?!"},
+    {"at_word": 27, "type": "freeze", "text": "company ni power", "label": "konon"},
+    {"at_word": 42, "type": "zoom", "text": "oh dah tutup"},
+    {"at_word": 65, "type": "freeze", "text": "sebab kos...", "label": "plot twist"}
+  ]
+}

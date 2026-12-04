@@ -1,0 +1,13 @@
+{
+  "accent": "#7c5cff",
+  "title": "Kenapa company hebat pun tutup?",
+  "left_label": "Saya",
+  "right_label": "Reaksi",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"],
+  "focus": [
+    {"at_word": 0, "side": "left"},
+    {"at_word": 27, "side": "right"},
+    {"at_word": 32, "side": "left"},
+    {"at_word": 46, "side": "both"}
+  ]
+}

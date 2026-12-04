@@ -1,0 +1,10 @@
+{"title":"RUMUSAN HARIAN","date":"KHAMIS, 19 NOV",
+ "ticker":["Harga minyak dunia naik 3% minggu ini","Ringgit dibuka lemah","Subsidi bersasar diteruskan"],
+ "ticker2":["Petrol: kenapa harga naik","5 perkara anda perlu tahu","Rumusan pagi ini"],
+ "scenes":[
+ {"category":"TOPIK HARI INI","lines":["Kenapa harga",{"text":"petrol naik?","highlight":"petrol"}],"seconds":4},
+ {"category":"DUNIA","lines":["Minyak mentah",{"text":"80 USD setong","highlight":"80 USD"},{"text":"purata 2026","color":"grey"}],"seconds":5},
+ {"category":"EKONOMI","lines":["Ringgit lemah,",{"text":"import mahal","color":"orange"}],"seconds":4.5},
+ {"category":"DASAR","lines":[{"text":"Subsidi disasarkan","highlight":"disasarkan"},"bukan semua dapat","harga lama"],"seconds":5.5},
+ {"category":"KESIMPULAN","lines":["Ikut pasaran,",{"text":"bukan ikut suka","color":"yellow"}],"seconds":4.5}
+]}

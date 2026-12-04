@@ -1,0 +1,8 @@
+{"title": "Berita Pantas",
+ "scenes": [
+  {"lines": ["Harga petrol", {"text": "naik lagi", "highlight": "naik"}], "number": "RM3.47", "number_label": "seliter RON97", "seconds": 4.5},
+  {"lines": ["Minyak mentah", "dunia melonjak"], "number": "+12%", "number_label": "sebulan", "seconds": 4.5},
+  {"lines": ["Ringgit lemah,", {"text": "kos import naik", "color": "red"}], "seconds": 4},
+  {"lines": ["Subsidi", {"text": "makin berat", "highlight": "berat", "highlight_color": "black"}, "untuk kerajaan"], "seconds": 4},
+  {"lines": ["Jimat minyak:", {"text": "rancang perjalanan", "highlight": "rancang"}], "seconds": 4.5}
+ ]}

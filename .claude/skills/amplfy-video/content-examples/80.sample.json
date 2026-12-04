@@ -1,0 +1,11 @@
+{
+  "accent": "#b5562f",
+  "show": "Sembang Santai",
+  "episode": "EP 12",
+  "keywords": ["tutup", "goyang", "hebat", "kos"],
+  "topics": [
+    {"at_word": 0, "text": "Kenapa company tutup"},
+    {"at_word": 32, "text": "2-3 tahun kemudian"},
+    {"at_word": 61, "text": "Punca sebenar"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "accent": "#b6ff2e",
+  "keyword_colors": {"tutup": "#ff3355", "kenapa": "#ff2bd6", "kos": "#ff3355", "wow": "#b6ff2e", "hebat": "#b6ff2e",
+                     "power": "#b6ff2e", "gah": "#b6ff2e", "goyang": "#ffc53d", "luaranya": "#b6ff2e", "sebab": "#ffc53d",
+                     "2-3": "#2de2ff", "tahun": "#2de2ff", "sekarang": "#2de2ff", "company": "#2de2ff"},
+  "splits": [
+    {"from_word": 12, "to_word": 31, "sign": "COMPANY", "sign_at_word": 14, "chart": "up", "chart_at_word": 24,
+     "big_word": "WOW", "big_at_word": 27, "hit_at_words": [30, 31]}
+  ],
+  "signs": [
+    {"place": "top", "type": "trend", "from_word": 0, "to_word": 4, "label": "— SITUASI SEMASA —", "direction": "down"},
+    {"place": "bottom", "type": "skyline", "from_word": 5, "to_word": 11, "label": "BANYAK COMPANY", "die_at_word": 8, "shake_at_word": 10},
+    {"place": "top", "type": "steps", "from_word": 32, "to_word": 45, "label": "MASA BERLALU",
+     "steps": ["+1 TAHUN", "+2 TAHUN", "+3 TAHUN"], "at_words": [32, 35, 37], "end_at_word": 45},
+    {"place": "bottom", "type": "switch", "from_word": 32, "to_word": 45, "from_text": "OPEN", "to_text": "CLOSED", "at_word": 45},
+    {"place": "top", "type": "headline", "from_word": 46, "to_word": 52, "word": "KENAPA?", "hit_at_words": [46, 48, 51]},
+    {"place": "bottom", "type": "versus", "from_word": 53, "to_word": 60,
+     "left_label": "LUARAN", "left_value": "GAH", "left_note": "★★★★★", "left_at_word": 57,
+     "right_label": "DALAMAN", "right_value": "???", "right_note": "▼ BOCOR", "right_at_word": 59},
+    {"place": "top", "type": "headline", "from_word": 61, "to_word": 66, "color": "#ffc53d", "label": "ANTARA SEBAB",
+     "before": "PUNCA #1", "word": "KOS", "at_word": 66, "word_color": "#ff3355"},
+    {"place": "bottom", "type": "counter", "from_word": 61, "to_word": 66, "label": "KOS BULANAN",
+     "from": 0, "to": 1850000, "prefix": "RM ", "hit_at_word": 66}
+  ]
+}

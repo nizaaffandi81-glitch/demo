@@ -1,0 +1,27 @@
+{
+  "accent": "pink",
+  "keywords": {"tutup": "red", "goyang": "pink", "wow": "pink", "power": "cyan", "hebat": "cyan", "kenapa": "pink",
+               "gah": "cyan", "2-3": "pink", "tahun": "pink", "sebab": "pink", "kos": "red", "company": "cyan"},
+  "hits": [{"at_word": 8}, {"at_word": 45, "flash": true}, {"at_word": 46, "flash": true, "shake": false}],
+  "beats": [
+    {"type": "narrator", "from_word": 0, "to_word": 3, "text": "SEKARANG NI..."},
+    {"type": "shutters", "from_word": 5, "to_word": 8, "at_word": 8, "burst": "TUTUP!"},
+    {"type": "wobble", "from_word": 9, "to_word": 13, "bubble": "GOYANG!", "at_word": 10},
+    {"type": "peek", "from_word": 14, "to_word": 22, "bubble": "HMM... COMPANY NI?"},
+    {"type": "rise", "from_word": 23, "to_word": 31, "burst": "HEBAT!", "at_word": 31},
+    {"type": "burst", "from_word": 27, "to_word": 31, "text": "WOW!", "shape": "star"},
+    {"type": "narrator", "from_word": 32, "to_word": 34, "text": "TAPI..."},
+    {"type": "story", "from_word": 32, "to_word": 45, "crash": "CRASH!", "crash_at_word": 45,
+     "frames": [
+       {"picture": "grow", "text": "↑$", "label": "TAHUN 1", "at_word": 32},
+       {"picture": "clock", "text": "2-3 TAHUN", "label": "KEMUDIAN...", "at_word": 35},
+       {"picture": "shutter", "text": "TUTUP!", "label": "AKHIRNYA", "at_word": 41}]},
+    {"type": "shout", "from_word": 46, "to_word": 52, "text": "KENAPA?!", "marks": "?"},
+    {"type": "versus", "from_word": 53, "to_word": 60,
+     "left_label": "LUARAN", "left_burst": "GAH!", "left_burst_at_word": 57,
+     "right_label": "DALAM", "right_burst": "KOSONG?", "right_at_word": 59},
+    {"type": "burst", "from_word": 57, "to_word": 60, "text": "GAH! HEBAT!", "shape": "bubble"},
+    {"type": "narrator", "from_word": 61, "to_word": 66, "text": "PUNCA SEBENAR..."},
+    {"type": "flyaway", "from_word": 61, "to_word": 66, "emoji": "👛", "flying": "💸", "burst": "KOS!", "at_word": 66}
+  ]
+}

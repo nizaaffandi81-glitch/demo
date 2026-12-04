@@ -1,0 +1,12 @@
+{
+  "accent": "#ffe600",
+  "hook_text": "Banyak company tutup",
+  "hook_to_word": 8,
+  "keywords": ["tutup", "goyang", "power", "hebat", "kos"],
+  "flashes": [
+    {"at_word": 27, "text": "Wow!"},
+    {"at_word": 35, "text": "2-3 tahun"},
+    {"at_word": 46, "text": "Kenapa?"},
+    {"at_word": 65, "text": "Sebab kos"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "accent": "#ffb400",
+  "reveal_at_word": 32,
+  "compare_until_word": 40,
+  "before_label": "Dulu",
+  "after_label": "Sekarang",
+  "result_text": "Dah tutup",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"]
+}

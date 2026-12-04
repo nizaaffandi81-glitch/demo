@@ -1,0 +1,9 @@
+{
+  "accent": "#ffb800",
+  "keywords": ["power", "hebat", "gah", "kos"],
+  "reviews": [
+    {"from_word": 12, "to_word": 31, "quote": "Dari luar nampak power dan hebat sangat.", "name": "Pemerhati Bisnes", "detail": "Pengikut setia", "stars": 5},
+    {"from_word": 32, "to_word": 45, "quote": "Tapi 2-3 tahun lepas tu, dah tutup.", "name": "Rakan Usahawan", "detail": "Pernah buka kedai", "stars": 2},
+    {"from_word": 55, "to_word": 66, "quote": "Gah di luar, tapi kos yang tak terkawal di dalam.", "name": "Akauntan Syarikat", "stars": 4}
+  ]
+}

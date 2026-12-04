@@ -1,0 +1,14 @@
+{
+  "accent": "#3b82f6",
+  "keywords": ["tutup", "goyang", "power", "hebat", "kos"],
+  "steps": [
+    {"at_word": 0, "text": "Tengok company sekeliling"},
+    {"at_word": 32, "text": "Semak 2-3 tahun kemudian"},
+    {"at_word": 61, "text": "Cari punca sebenar"}
+  ],
+  "zooms": [
+    {"from_word": 5, "to_word": 11, "region": "top"},
+    {"from_word": 27, "to_word": 31, "region": "center"},
+    {"from_word": 61, "to_word": 66, "region": "bottom"}
+  ]
+}

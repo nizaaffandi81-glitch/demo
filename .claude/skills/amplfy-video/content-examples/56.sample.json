@@ -1,0 +1,13 @@
+{
+  "accent": "#ffd400",
+  "keywords": ["tutup", "goyang", "power", "hebat", "gah", "kos"],
+  "product": "Company yang gah",
+  "price": {"was": "GAH", "now": "KOS?", "at_word": 53, "until_word": 66},
+  "features": [
+    {"text": "Nampak power", "at_word": 30},
+    {"text": "Tutup dalam 2-3 tahun", "at_word": 35},
+    {"text": "Hebat dari luar", "at_word": 57},
+    {"text": "Punca: kos", "at_word": 62}
+  ],
+  "zoom_words": [8, 27, 45, 66]
+}

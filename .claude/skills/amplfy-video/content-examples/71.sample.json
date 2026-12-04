@@ -1,0 +1,11 @@
+{
+  "accent": "#1f6feb",
+  "desk": "Laporan bisnes",
+  "keywords": ["tutup", "goyang", "hebat", "kos"],
+  "lower_thirds": [
+    {"from_word": 0, "to_word": 19, "name": "Aiman Hakim", "title": "Penganalisis perniagaan"},
+    {"from_word": 46, "to_word": 66, "name": "Kenapa company tutup?", "title": "Punca sebenar di sebalik nama besar"}
+  ],
+  "ticker_label": "Terkini",
+  "ticker": ["Banyak syarikat besar tutup operasi tahun ini", "Kos operasi naik, margin makin nipis", "Pakar: jenama gah tak jamin tahan lama"]
+}

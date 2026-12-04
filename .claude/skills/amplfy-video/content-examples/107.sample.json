@@ -1,0 +1,40 @@
+{
+  "keywords": {"tutup": "red", "kenapa": "blue", "kos": "red", "goyang": "orange", "wow": "green", "power": "green",
+               "gah": "green", "hebat": "green", "2-3": "blue", "sebab": "orange", "sekarang": "blue", "company": "blue", "tahun": "blue"},
+  "blocks": [
+    {"type": "banner", "from_word": 0, "to_word": 11, "icon": "📰", "color": "orange", "app": "Berita", "when": "sekarang",
+     "title": "Lagi syarikat umum tutup operasi", "body": "Senarai minggu ini makin panjang…"},
+    {"type": "banner", "from_word": 6, "to_word": 11, "icon": "📉", "color": "blue", "app": "Pasaran", "when": "baru saja",
+     "title": "12 syarikat tutup bulan ini", "body": "Ramai pemilik kata kos naik mendadak"},
+    {"type": "toggle", "from_word": 7, "to_word": 11, "icon": "🏪", "name": "Kedai Runcit Maju",
+     "on_label": "Beroperasi", "off_label": "Ditutup", "at_word": 8},
+    {"type": "stock", "from_word": 6, "to_word": 11, "label": "Indeks Syarikat", "value": "1,284.50",
+     "change": "4.82% hari ini", "direction": "down", "at_word": 10},
+    {"type": "post", "from_word": 12, "to_word": 31, "header": "Laman", "account": "Gemilang Co.", "initials": "GC",
+     "subtitle": "Ditaja · 2j", "image_emoji": "🏢", "image_text": "Cawangan ke-50 dibuka! 🎉",
+     "likes_from": 1204, "likes_to": 48200, "likes_label": "suka", "like_at_word": 24,
+     "comments": [
+       {"name": "aina_", "text": "wow power 🔥", "at_word": 28},
+       {"name": "hakimz", "text": "hebat gila, 50 cawangan 👏", "at_word": 30},
+       {"name": "nurul.r", "text": "nak kerja sini!! 😍", "at_word": 31}]},
+    {"type": "years", "from_word": 32, "to_word": 44, "label": "⏳ 2–3 tahun kemudian", "steps": ["2023", "2024", "2025", "2026"]},
+    {"type": "banner", "from_word": 45, "to_word": 45, "icon": "🔴", "color": "red", "app": "Berita", "when": "baru saja",
+     "title": "Gemilang Co. tutup semua cawangan", "body": "“Terima kasih atas sokongan anda selama ini”", "shake": true},
+    {"type": "search", "from_word": 46, "to_word": 52, "query": "kenapa syarikat besar tutup?",
+     "suggestions": ["kenapa syarikat gah tiba-tiba tutup", "punca sebenar syarikat bankrap"]},
+    {"type": "chat", "from_word": 37, "to_word": 52, "messages": [
+       {"text": "korang ingat Gemilang Co.? 🤔", "name": "AM", "at_word": 37},
+       {"text": "eh company tu tutup?!", "side": "right", "at_word": 44},
+       {"text": "baru 2 tahun je…", "name": "SN", "at_word": 46},
+       {"text": "dulu nampak gah gila 😳", "name": "RZ", "at_word": 50, "typing": true},
+       {"text": "kenapa eh? luar nampak hebat", "side": "right", "at_word": 52}]},
+    {"type": "profile", "from_word": 53, "to_word": 66, "account": "Gemilang Co.", "initials": "GC",
+     "subtitle": "50 cawangan · 1.2J pengikut", "tabs": ["Luaran", "Dalaman"],
+     "tiles": [{"value": "⭐ 4.9", "label": "Rating"}, {"value": "🏆", "label": "Top Brand"}, {"value": "📈 +320%", "label": "Jualan"}],
+     "highlight": "✨ Pejabat baru, menara 40 tingkat", "switch_at_word": 61,
+     "rows": [{"icon": "🏢", "label": "Sewa premis", "amount": "−RM85,000"}, {"icon": "👥", "label": "Gaji staf", "amount": "−RM120,000"},
+              {"icon": "📣", "label": "Marketing", "amount": "−RM60,000"}, {"icon": "🏦", "label": "Bayaran hutang", "amount": "−RM45,000"}],
+     "total": {"label": "Baki bulan ini", "amount": "−RM210,000"},
+     "warning": {"app": "Kewangan", "when": "sekarang", "title": "Kos melebihi hasil", "body": "3 bulan berturut-turut", "at_word": 65}}
+  ]
+}

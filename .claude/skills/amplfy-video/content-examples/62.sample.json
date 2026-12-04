@@ -1,0 +1,11 @@
+{
+  "accent": "#e9a46a",
+  "title": "Gah di Luar",
+  "subtitle": "kisah sebuah company",
+  "keywords": ["tutup", "hebat", "gah", "kos"],
+  "chapters": [
+    {"at_word": 20, "title": "Pada mulanya, hebat"},
+    {"at_word": 32, "title": "Kemudian, tutup"},
+    {"at_word": 61, "title": "Punca sebenar"}
+  ]
+}
