@@ -129,11 +129,11 @@ L = {
 
 # --- scenes: (start, end) seconds ---
 SCENES = [
-    (0.0, 3.5, "hook"),
-    (3.5, 7.5, "name"),
-    (7.5, 11.5, "ball"),
-    (11.5, 17.0, "benefit"),
-    (17.0, 22.0, "cta"),
+    (0.0, 3.85, "hook"),   # disegerakkan dengan suara latar ElevenLabs
+    (3.85, 9.7, "name"),
+    (9.7, 16.1, "ball"),
+    (16.1, 21.35, "benefit"),
+    (21.35, 27.5, "cta"),
 ]
 DUR = SCENES[-1][1]
 
@@ -148,7 +148,7 @@ def render(t):
         f = bg_frame(1.0, 1.25, (0.5, 0.5), (0.5, 0.45), p, dim=0.35)
         shake = math.sin(lt * 40) * 6 * max(0, 1 - lt / 0.6)
         place(f, L["hook1"], W / 2 + shake, 700, pop(lt / 0.45))
-        place(f, L["hook2"], W / 2, 1450, pop((lt - 1.4) / 0.4))
+        place(f, L["hook2"], W / 2, 1450, pop((lt - 2.85) / 0.4))
     elif name == "name":
         f = bg_frame(1.35, 1.05, (0.45, 0.35), (0.5, 0.5), p, dim=0.1)
         place(f, L["name"], W / 2, 260, pop(lt / 0.4))
@@ -161,7 +161,7 @@ def render(t):
         f = bg_frame(1.1, 1.3, (0.5, 0.55), (0.5, 0.5), p, dim=0.45)
         place(f, L["btitle"], W / 2, 330, pop(lt / 0.4))
         for i, k in enumerate(["b1", "b2", "b3", "b4"]):
-            tt = (lt - 0.6 - i * 0.7) / 0.35
+            tt = (lt - 0.4 - i * 1.0) / 0.35
             slide = (1 - ease(tt)) * 700
             place(f, L[k], W / 2 + slide, 700 + i * 220, 1, ease(tt))
     else:  # cta
@@ -240,5 +240,14 @@ if __name__ == "__main__":
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
                     os.path.join(OUT, "promo_urut_kepala.mp4")], check=True)
-    for ts in (1.5, 5.5, 9.5, 14.5, 20.0):
+    vo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voiceover.mp3")
+    if os.path.exists(vo):  # versi dengan suara latar + muzik perlahan di belakang
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", vo, "-i", wav,
+                        "-filter_complex",
+                        "[1:a]adelay=200|200,volume=1.6[v];[2:a]volume=0.18[m];"
+                        "[v][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                        "-shortest", "-movflags", "+faststart",
+                        os.path.join(OUT, "promo_urut_kepala_suara.mp4")], check=True)
+    for ts in (3.2, 7.0, 12.0, 20.0, 25.0):
         render(ts).save(os.path.join(OUT, f"frame_{ts:04.1f}.jpg"), quality=80)
